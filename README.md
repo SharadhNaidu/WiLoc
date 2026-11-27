@@ -2,6 +2,8 @@
 
 WiLoc is an indoor robot localization framework and ROS 2 package that tracks a differential-drive robot using only Wi-Fi Received Signal Strength Indication (RSSI) and wheel odometry, without cameras or LIDAR.
 
+More about it, and my other work, on [sharadh.blog](https://sharadh.blog/projects/#wiloc).
+
 WiLoc includes both a ROS-agnostic core library (`wiloc`) with radio propagation and Bayes filter implementations, and a full ROS 2 Humble + Gazebo Classic simulation environment (`wiloc_ros`) featuring **WiLoc Studio**, an interactive 3D and real-time visualization UI.
 
 ---
